@@ -1,0 +1,16 @@
+# Tests and builds greeter with Stonekey's build. On main it is also pushed and signed: the digest is in the run's summary.
+name: greeter
+on:
+  pull_request:
+    paths: [greeter/**, .github/workflows/greeter.yml]
+  push:
+    branches: [main]
+    paths: [greeter/**, .github/workflows/greeter.yml]
+permissions: {}
+jobs:
+  build:
+    permissions: { contents: read, packages: write, id-token: write }
+    uses: 0xste/stonekey/.github/workflows/build.yml@main # Stonekey accepts images from no other version
+    with:
+      context: greeter
+      name: greeter
