@@ -1,0 +1,6 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello
+  annotations:
+    stonekey.xyz/repository: 0xste/stonekey-example

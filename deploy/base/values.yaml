@@ -1,0 +1,22 @@
+# The platform's own nginx, until this repository builds an image of its own.
+image:
+  repositoryBase: stonekey
+  name: nginx
+  tag: "1.31-alpine"
+  digest: sha256:91ef99031c8597c197829080207d8c44cf057ec0f9bbd3b1bfe5824281b4900c
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
+probes:
+  liveness:
+    httpGet: { path: /, port: http }
+  readiness:
+    httpGet: { path: /, port: http }
+writablePaths:
+  - /var/cache/nginx
+  - /var/run
+httpRoute:
+  enabled: true
