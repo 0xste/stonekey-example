@@ -1,3 +1,6 @@
+chart:
+  name: workload # one of the charts in Stonekey's charts/
+  version: "0.2" # the newest 0.2.x
 # The platform's own nginx, until this repository builds an image of its own.
 image:
   repositoryBase: stonekey
