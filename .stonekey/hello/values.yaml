@@ -27,6 +27,3 @@ writablePaths:
   - /var/run
 httpRoute:
   enabled: true
-# Temporary, to test a delivery that changes the network rules. It lets in a tenant that does not exist.
-network:
-  allowFrom: [0xste/nobody]
