@@ -5,8 +5,8 @@ chart:
 image:
   repositoryBase: stonekey-example
   name: greeter
-  tag: c9d1b4fd25f49d029773719b30a1b7e321600e94
-  digest: sha256:1e94af67cf550a6c48fb9d7f6010d5fe583b83b5216edc36ab2d4bc64d140dbe
+  tag: a7c5e0fa2462b093d21a70ecdb88a951b8be78a4
+  digest: sha256:b4113cc04d2072f3bac5fdb3f53bb1a45feec5de6501a76ba162cd762f696a9f
 resources:
   requests:
     cpu: 10m
