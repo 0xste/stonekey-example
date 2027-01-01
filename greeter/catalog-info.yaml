@@ -1,6 +1,0 @@
-apiVersion: backstage.io/v1alpha1
-kind: Component
-metadata:
-  name: greeter
-  annotations:
-    stonekey.xyz/repository: 0xste/stonekey-example
