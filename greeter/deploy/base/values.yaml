@@ -1,0 +1,22 @@
+chart:
+  name: workload
+  version: "0.2"
+# From the run of .github/workflows/greeter.yml on main.
+image:
+  repositoryBase: stonekey-example
+  name: greeter
+  tag: c9d1b4fd25f49d029773719b30a1b7e321600e94
+  digest: sha256:1e94af67cf550a6c48fb9d7f6010d5fe583b83b5216edc36ab2d4bc64d140dbe
+resources:
+  requests:
+    cpu: 10m
+    memory: 16Mi
+  limits:
+    memory: 64Mi
+probes:
+  liveness:
+    httpGet: { path: /healthz, port: http }
+  readiness:
+    httpGet: { path: /healthz, port: http }
+httpRoute:
+  enabled: true
