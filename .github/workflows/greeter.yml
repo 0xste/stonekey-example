@@ -14,3 +14,4 @@ jobs:
     with:
       context: greeter
       name: greeter
+      platforms: linux/amd64,linux/arm64 # servers, and a Mac
