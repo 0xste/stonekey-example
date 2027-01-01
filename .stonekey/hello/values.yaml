@@ -1,6 +1,9 @@
 chart:
   name: workload # one of the charts in Stonekey's charts/
   version: "0.2" # the newest 0.2.x
+# The environments are the folders next to this file.
+placement:
+  providers: [kind] # a laptop
 # The platform's own nginx, built and signed on GitHub.
 image:
   repositoryBase: stonekey

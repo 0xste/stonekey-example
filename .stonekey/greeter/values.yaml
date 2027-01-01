@@ -1,6 +1,9 @@
 chart:
   name: workload
   version: "0.2"
+# The environments are the folders next to this file.
+placement:
+  providers: [kind] # a laptop
 # Changed by .github/workflows/greeter.yml, in a pull request for each new image.
 image:
   repositoryBase: stonekey-example
