@@ -1,7 +1,7 @@
 chart:
   name: workload
   version: "0.2"
-# From the run of .github/workflows/greeter.yml on main.
+# Changed by .github/workflows/greeter.yml, in a pull request for each new image.
 image:
   repositoryBase: stonekey-example
   name: greeter
