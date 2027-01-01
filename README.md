@@ -3,7 +3,7 @@
 Services running on [Stonekey](https://github.com/0xste/stonekey), one folder each:
 
 - [`hello`](hello): the smallest one, the platform's own web server. Two files.
-- [`greeter`](greeter): a small Go program, tested, built and signed by Stonekey's workflow. Not deployed yet.
+- [`greeter`](greeter): a small Go program, tested, built and signed by Stonekey's workflow.
 
 In a service's folder:
 
