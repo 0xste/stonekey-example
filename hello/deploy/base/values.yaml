@@ -1,12 +1,12 @@
 chart:
   name: workload # one of the charts in Stonekey's charts/
   version: "0.2" # the newest 0.2.x
-# The platform's own nginx, until this repository builds an image of its own.
+# The platform's own nginx, built and signed on GitHub.
 image:
   repositoryBase: stonekey
   name: nginx
-  tag: "1.31-alpine"
-  digest: sha256:91ef99031c8597c197829080207d8c44cf057ec0f9bbd3b1bfe5824281b4900c
+  tag: e176292ef7733ec367e3fc4a657095cd46f9e0a3
+  digest: sha256:f0f229c762dbae982cdf8b3017730342f7cd5728190062d8e5a5cd15a6e84442
 replicaCount: 3
 resources:
   requests:
