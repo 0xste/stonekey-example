@@ -1,18 +1,14 @@
 # stonekey-example
 
-Services running on [Stonekey](https://github.com/0xste/stonekey), one folder each:
+Services running on [Stonekey](https://github.com/0xste/stonekey). Each folder in [`.stonekey/`](.stonekey) is one, and has the service's name:
 
-- [`hello`](hello): the smallest one, the platform's own web server. Two files.
-- [`greeter`](greeter): a small Go program, tested, built and signed by Stonekey's workflow.
+- [`hello`](.stonekey/hello): the smallest one, the platform's own web server. One file.
+- [`greeter`](.stonekey/greeter): a small Go program. Its [code](greeter) is tested, built and signed by Stonekey's workflow.
 
-In a service's folder:
-
-- `catalog-info.yaml`: its name and repository
-- `deploy/base/values.yaml`: what it runs, on which chart
-- [`CODEOWNERS`](CODEOWNERS), for the whole repository: who owns it
+`values.yaml` says what runs, on which chart. [`CODEOWNERS`](CODEOWNERS) says who owns it.
 
 Check a service, with a checkout of Stonekey next to this one:
 
 ```bash
-../stonekey/platform/render/validate.sh hello
+../stonekey/platform/render/validate.sh .stonekey/hello
 ```
